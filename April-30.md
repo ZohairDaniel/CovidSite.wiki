@@ -1,2 +1,2 @@
 Daniel:
-I created the 3 pages and installed a nav bar that utilizes css.
+Today I created 3 pages that the website will revolve around. One will be for the Coronavirus Leaflet map, the second will be for coronavirus data, ideally, we will use graphs, and the final one will give a quick description on Coronavirus and provide useful facts. I also created a navbar that will allow the user to easily switch through the different pages and styled it using CSS to look good. When the user hovers over a button it changes to a lighter colour and when the user clicks on one of the pages that button will stay a lighter colour. This is simply the beginning of the project and will act as a skeleton to the rest of the code.![](Screen Shot 2020-05-23 at 3.02.45 PM.png)
