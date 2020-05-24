@@ -4,3 +4,4 @@ Today I created 3 pages that the website will revolve around. One will be for th
 This image is the code used for the navbar, you can see the 3 different .HTML files used. One has class="active", it shows that the screenshot is taken from the Data page, the active class changes based on what file you are on.
 ![](https://github.com/ZohairDaniel/CovidSite/blob/master/Screenshot.png)
 This code shows the CSS used to make the navbar look good. It mainly changes the colour of the buttons, the size and design, as well as the colour for both the normal, selected, and hovered over button.
+I also took the leaflet map that we created in class a week or two ago and put it onto the home page.
