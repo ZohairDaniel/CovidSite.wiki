@@ -8,3 +8,6 @@ I decided the 3 circle types would be different colors so I decided to change th
 ### Final CSS
 
 At this point, I was just changing fonts of either forgotten paragraphs, titles, or other types of texts (p-tag, h1-tag, h2-tag, h3-tag,etc. 
+![](https://github.com/ZohairDaniel/CovidSite/blob/master/22.png)
+![](https://github.com/ZohairDaniel/CovidSite/blob/master/221.png)
+![](https://github.com/ZohairDaniel/CovidSite/blob/master/222.png)
