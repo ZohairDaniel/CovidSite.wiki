@@ -5,3 +5,4 @@ today was the day that I finalized the map. I was able to fix the problem that I
 ## How I did it?
 
 It was a simple process. I just made another layer group and put all of the circles inside it editing a piece of code within each circle using a find and replace program on my computer. After this, the map was ready, as a working prototype. 
+![](https://github.com/ZohairDaniel/CovidSite/blob/master/may%2014.png)
