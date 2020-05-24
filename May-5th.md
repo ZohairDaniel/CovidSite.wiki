@@ -1,1 +1,1 @@
-Daniel: 
+Daniel: Today I went ahead and started to look for ways to put a chart/graph into the website. My goal will be to have at least one chart that will label the top 10 countries of a certain category such as cases/tests/deaths or recoveries. I found that I will most likely use a canvas and draw the graph that way and use data from John Hopkins University.
